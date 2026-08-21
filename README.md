@@ -1,6 +1,7 @@
 # The Royal Heritage — Luxury Palace Hotel, Jaipur
 
 A premium hotel website built with React and Vite, designed for the Indian luxury hospitality market. Fully static, no backend required — deploys directly to Cloudflare Pages.
+**Live Demo:** https://royal-heritage-iko.pages.dev
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)
